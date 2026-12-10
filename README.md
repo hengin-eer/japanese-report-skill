@@ -1,3 +1,6 @@
+> [!NOTE]
+> このリポジトリは **[hengin-eer/skills](https://github.com/hengin-eer/skills)**（`skills/japanese-report-writing/`）へ統合・移行しました。今後の更新は統合先で行います。
+
 # Codex Japanese Report Skill
 
 日本語の実験レポート・学術レポート作成を支援する Codex Skill です。
